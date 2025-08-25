@@ -20,6 +20,7 @@
 
 #include "private/error.h"
 #include "private/memory.h"
+#include <stdio.h>
 
 /**
  * MAX_URI_LENGTH:
